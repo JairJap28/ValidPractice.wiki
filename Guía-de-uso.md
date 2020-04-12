@@ -15,3 +15,9 @@ Se mostrará la información relacionado con el track seleccionado, ademas se pe
 
 ![Detalle track](https://user-images.githubusercontent.com/40800776/79079810-f1374c00-7cd6-11ea-9924-c0cdf21b5937.gif)
 ![landscape](https://user-images.githubusercontent.com/40800776/79079988-f47f0780-7cd7-11ea-9d5d-e93d0afee8c8.gif)
+
+### **Eliminación Datos**  
+
+Para eliminar los datos se presiona la opción de Borrar Todos del menú superior, si se esta conectado se vuelve a realizar la petición al API en caso contrario saldrá una alerta.  
+
+![eliminar datos](https://user-images.githubusercontent.com/40800776/79080987-eb456900-7cde-11ea-8b1a-171b028d0b3a.gif)
