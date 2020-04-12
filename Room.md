@@ -1,4 +1,3 @@
-# Room
 Para el manejo de datos se utilizó la biblioteca de persistencia [Room](https://developer.android.com/topic/libraries/architecture/room.html), la cual brinda una capa de abstracción de SQLite que permite acceder a la base de datos sin problemas y, al mismo tiempo, aprovechar toda la potencia de SQLite.
 
 El esquema de base de datos que se utilizó fue el siguiente:
