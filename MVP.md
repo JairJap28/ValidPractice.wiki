@@ -1,4 +1,4 @@
-La aplicación fue desarrollada bajo la arquitectura MVP, se constituye de las siguientes capas:
+La aplicación fue desarrollada bajo la arquitectura MVP (Modelo - Vista - Presentador), se constituye de las siguientes capas:
 ## Modelo
 
 El modelo se encarga de la obtención, modificación y almacenamiento de los datos, cuenta con dos recursos de información:  
